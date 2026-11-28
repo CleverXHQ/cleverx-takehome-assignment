@@ -181,10 +181,12 @@ We care about it working correctly more than how it looks.
 
 ## What to send back
 
-Within 5 days, a zip, or a link to a **private** GitHub repo that you share with the
-person who sent you this task, with:
+Within 5 days, send everything in one email to the address in the message that brought
+you here. Mail servers reject zip files with code in them, so send links (Google Drive,
+Dropbox or similar), not attachments:
 
-1. **The repo**, with its full git history.
+1. **The repo**, with its full git history: a zip of the folder with `.git` in it and
+   without `node_modules`.
 2. **`DECISIONS.md`** at the root, **800 words at most, written by you** and not by your
    agent. Short and exact beats long:
    - what caused Dana's first bug, and how you confirmed it;
